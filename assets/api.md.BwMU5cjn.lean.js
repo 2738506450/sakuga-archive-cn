@@ -1,0 +1,1 @@
+import{_ as e,o,c as t,a2 as d}from"./chunks/framework.Cl0yGWBJ.js";const _=JSON.parse('{"title":"开放 JSON 接口说明","description":"","frontmatter":{},"headers":[],"relativePath":"api.md","filePath":"api.md"}'),r={name:"api.md"};function c(i,a,s,n,l,h){return o(),t("div",null,[...a[0]||(a[0]=[d("",13)])])}const m=e(r,[["render",c]]);export{_ as __pageData,m as default};

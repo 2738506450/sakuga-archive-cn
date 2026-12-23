@@ -1,0 +1,31 @@
+{
+  "spec_version": "1.0.0",
+  "updated_at": "2026-12-23",
+  "items": [
+    {
+      "booru_id": 142857,
+      "work_zh": "机动战士高达0080 口袋里的战争",
+      "work_ja": "機動戦士ガンダム0080 ポケットの中の戦争",
+      "episode": "01",
+      "animator_ids": ["iso-mitsuo"],
+      "role": "原画",
+      "status": "confirmed",
+      "tags": ["矶爆炸", "3k全原画", "巨大感", "机械"],
+      "time_ref": {
+        "start": "01:24",
+        "end": "01:58",
+        "source_type": "BD",
+        "note": "开场战与甩导弹长卡，不同压制组片头黑屏可能有 ±2 秒偏差"
+      },
+      "source_refs": [
+        {
+          "label": "Anitama 矶光雄作画 MAD 文案",
+          "url": "https://anitama.slanterns.net/",
+          "archive_path": "archive/animators/iso-mitsuo.md"
+        }
+      ],
+      "note": "标志性三角影爆炸与巨大机器人物理受力表现。",
+      "updated_at": "2026-12-23"
+    }
+  ]
+}

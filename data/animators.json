@@ -1,0 +1,328 @@
+{
+  "spec_version": "1.0.0",
+  "updated_at": "2026-12-23",
+  "items": [
+    {
+      "id": "iso-mitsuo",
+      "name_zh": "矶光雄",
+      "name_ja": "磯光雄",
+      "name_romaji": "Iso Mitsuo",
+      "booru_tag": "mitsuo_iso",
+      "aliases": [
+        "小田川幹雄",
+        "いそみつお"
+      ],
+      "birth_year": 1966,
+      "archive_path": "archive/animators/iso-mitsuo.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=mitsuo_iso",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/34.html",
+        "bangumi": "https://bgm.tv/person/1447"
+      },
+      "summary": "以《高达0080》矶爆炸与《祖先大人万万岁》3k全原画革新写实作画理念。"
+    },
+    {
+      "id": "kitagawa-takayuki",
+      "name_zh": "北川隆之",
+      "name_ja": "北川隆之",
+      "name_romaji": "Kitagawa Takayuki",
+      "booru_tag": "takayuki_kitagawa",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2015-11-10.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=takayuki_kitagawa",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1680.html"
+      }
+    },
+    {
+      "id": "ebata-ryouma",
+      "name_zh": "江畑谅真",
+      "name_ja": "江畑諒真",
+      "name_romaji": "Ebata Ryouma",
+      "booru_tag": "ryouma_ebata",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2016-02-16.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=ryouma_ebata",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/974.html",
+        "jfdb": "https://jfdb.jp/person/37745"
+      }
+    },
+    {
+      "id": "fujisawa-kenichi",
+      "name_zh": "藤泽研一",
+      "name_ja": "藤沢研一",
+      "name_romaji": "Fujisawa Kenichi",
+      "booru_tag": "kenichi_fujisawa",
+      "aliases": [
+        "藤澤研一",
+        "藤沢健一"
+      ],
+      "archive_path": "archive/animators/anitama-2016-03-22.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=kenichi_fujisawa",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1201.html"
+      }
+    },
+    {
+      "id": "suetomi-shinji",
+      "name_zh": "末富慎治",
+      "name_ja": "末冨慎治",
+      "name_romaji": "Suetomi Shinji",
+      "booru_tag": "shinji_suetomi",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2016-04-12.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=shinji_suetomi",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/477.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=shinji_suetomi"
+      }
+    },
+    {
+      "id": "kugai-norifumi",
+      "name_zh": "久贝典史",
+      "name_ja": "久貝典史",
+      "name_romaji": "Kugai Norifumi",
+      "booru_tag": "norifumi_kugai",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2016-05-24.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=norifumi_kugai",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1782.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=norifumi_kugai"
+      }
+    },
+    {
+      "id": "hayashi-yuki",
+      "name_zh": "林祐己",
+      "name_ja": "林祐己",
+      "name_romaji": "Hayashi Yuki",
+      "booru_tag": "yuki_hayashi",
+      "aliases": [
+        "林宏一"
+      ],
+      "archive_path": "archive/animators/anitama-2016-07-19.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=yuki_hayashi",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/497.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=yuki_hayashi"
+      }
+    },
+    {
+      "id": "kawano-tatsurou",
+      "name_zh": "川野达朗",
+      "name_ja": "川野達朗",
+      "name_romaji": "Kawano Tatsurou",
+      "booru_tag": "tatsurou_kawano",
+      "aliases": [
+        "ちゃう",
+        "chau",
+        "川野達郎"
+      ],
+      "archive_path": "archive/animators/anitama-2016-08-16.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=tatsurou_kawano",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1566.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=tatsurou_kawano",
+        "anitama": "https://anitama.slanterns.net/Anitama-Backup/article/44c22ec8152b250c"
+      }
+    },
+    {
+      "id": "watanabe-yuuki",
+      "name_zh": "渡边祐记",
+      "name_ja": "渡邉祐記",
+      "name_romaji": "Watanabe Yuuki",
+      "booru_tag": "yuuki_watanabe",
+      "aliases": [
+        "あになべ",
+        "aninabe"
+      ],
+      "archive_path": "archive/animators/anitama-2016-10-18.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=yuuki_watanabe",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1741.html",
+        "studio": "https://yostar-pictures.co.jp/staff/detail/1944/"
+      }
+    },
+    {
+      "id": "matsumoto-kengo",
+      "name_zh": "松本显吾",
+      "name_ja": "松本顕吾",
+      "name_romaji": "Matsumoto Kengo",
+      "booru_tag": "kengo_matsumoto",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2017-02-14.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=kengo_matsumoto",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1715.html",
+        "anibase": "https://anibase.net/en/people/mLEeW/Kengo-Matsumoto"
+      }
+    },
+    {
+      "id": "tanaka-hironori",
+      "name_zh": "田中宏纪",
+      "name_ja": "田中宏紀",
+      "name_romaji": "Tanaka Hironori",
+      "booru_tag": "hironori_tanaka",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2017-03-20.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=hironori_tanaka",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/711.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=hironori_tanaka"
+      }
+    },
+    {
+      "id": "takase-kenichi",
+      "name_zh": "高濑健一",
+      "name_ja": "高瀬健一",
+      "name_romaji": "Takase Kenichi",
+      "booru_tag": "kenichi_takase",
+      "aliases": [
+        "進藤ケンイチ"
+      ],
+      "archive_path": "archive/animators/anitama-2017-05-23.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=kenichi_takase",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1203.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=kenichi_takase"
+      }
+    },
+    {
+      "id": "takahashi-shinya",
+      "name_zh": "高桥信也",
+      "name_ja": "高橋しんや",
+      "name_romaji": "Takahashi Shinya",
+      "booru_tag": "shinya_takahashi",
+      "aliases": [
+        "針井新哉",
+        "高橋信也"
+      ],
+      "archive_path": "archive/animators/anitama-2017-08-15.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=shinya_takahashi",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/660.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=shinya_takahashi",
+        "name_note": "https://www.dakedake.com/person/579"
+      }
+    },
+    {
+      "id": "okita-hirofumi",
+      "name_zh": "冲田博文",
+      "name_ja": "沖田博文",
+      "name_romaji": "Okita Hirofumi",
+      "booru_tag": "hirofumi_okita",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2017-09-19.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=hirofumi_okita",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1751.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=hirofumi_okita"
+      }
+    },
+    {
+      "id": "sakai-satoshi",
+      "name_zh": "酒井智史",
+      "name_ja": "酒井智史",
+      "name_romaji": "Sakai Satoshi",
+      "booru_tag": "satoshi_sakai",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2017-10-17.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=satoshi_sakai",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/2185.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=satoshi_sakai"
+      }
+    },
+    {
+      "id": "matsuo-yuusuke",
+      "name_zh": "松尾祐辅",
+      "name_ja": "松尾祐輔",
+      "name_romaji": "Matsuo Yuusuke",
+      "booru_tag": "yuusuke_matsuo",
+      "aliases": [
+        "fugo",
+        "フゴ"
+      ],
+      "archive_path": "archive/animators/anitama-2017-11-14.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=yuusuke_matsuo",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/968.html",
+        "bangumi": "https://bangumi.tv/person/8178/works/position/15"
+      }
+    },
+    {
+      "id": "uda-sakiko",
+      "name_zh": "宇田早辉子",
+      "name_ja": "宇田早輝子",
+      "name_romaji": "Uda Sakiko",
+      "booru_tag": "sakiko_uda",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2018-03-17.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=sakiko_uda",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1907.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=sakiko_uda"
+      }
+    },
+    {
+      "id": "hayashi-isao",
+      "name_zh": "林勇雄",
+      "name_ja": "林勇雄",
+      "name_romaji": "Hayashi Isao",
+      "booru_tag": "isao_hayashi",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2018-06-15.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=isao_hayashi",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/975.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=isao_hayashi"
+      }
+    },
+    {
+      "id": "imazaki-itsuki",
+      "name_zh": "伊魔崎斋",
+      "name_ja": "いまざきいつき",
+      "name_romaji": "Imazaki Itsuki",
+      "booru_tag": "itsuki_imazaki",
+      "aliases": [
+        "伊魔崎斎",
+        "楳図薫"
+      ],
+      "archive_path": "archive/animators/anitama-2018-10-16.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=itsuki_imazaki",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/292.html",
+        "mangaseek": "https://mangaseek.net/person/6922.html"
+      }
+    },
+    {
+      "id": "hori-takafumi",
+      "name_zh": "堀刚史",
+      "name_ja": "堀剛史",
+      "name_romaji": "Hori Takafumi",
+      "booru_tag": "takafumi_hori",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2018-12-20.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=takafumi_hori",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1116.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=takafumi_hori"
+      }
+    },
+    {
+      "id": "toda-mai",
+      "name_zh": "户田麻衣",
+      "name_ja": "戸田麻衣",
+      "name_romaji": "Toda Mai",
+      "booru_tag": "mai_toda",
+      "aliases": [],
+      "archive_path": "archive/animators/anitama-2019-10-20.md",
+      "external_links": {
+        "sakugabooru": "https://www.sakugabooru.com/post?tags=mai_toda",
+        "atwiki": "https://w.atwiki.jp/sakuga/pages/1736.html",
+        "sakugabooru_wiki": "https://www.sakugabooru.com/wiki/show?title=mai_toda"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sakuga CN Cuts Index",
+  "type": "object",
+  "required": ["spec_version", "updated_at", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "spec_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "updated_at": { "type": "string", "format": "date" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["booru_id", "work_zh", "episode", "animator_ids", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "booru_id": { "type": "integer", "minimum": 1 },
+          "work_zh": { "type": "string", "minLength": 1 },
+          "work_ja": { "type": "string" },
+          "episode": { "type": "string", "minLength": 1 },
+          "animator_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+          },
+          "role": { "type": "string", "default": "原画" },
+          "status": { "type": "string", "enum": ["confirmed", "credited", "presumed"] },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "time_ref": {
+            "type": ["object", "null"],
+            "required": ["start", "end", "source_type"],
+            "additionalProperties": false,
+            "properties": {
+              "start": { "type": "string", "pattern": "^\\d{2}:\\d{2}(?::\\d{2})?$" },
+              "end": { "type": "string", "pattern": "^\\d{2}:\\d{2}(?::\\d{2})?$" },
+              "source_type": { "type": "string", "enum": ["BD", "TV", "WEB", "DVD", "MOVIE", "OTHER"] },
+              "note": { "type": "string" }
+            }
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label"],
+              "additionalProperties": false,
+              "properties": {
+                "label": { "type": "string" },
+                "url": { "type": "string", "format": "uri" },
+                "wayback_url": { "type": "string", "format": "uri" },
+                "archive_path": { "type": "string" }
+              }
+            }
+          },
+          "note": { "type": "string" },
+          "updated_at": { "type": "string", "format": "date" }
+        }
+      }
+    }
+  }
+}
